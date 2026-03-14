@@ -1,0 +1,552 @@
+  html {
+    scroll-behavior: smooth;
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .portfolio-container {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+  }
+  .navlist {
+    display: flex;
+    gap: 4rem;
+    height: 15vh;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+  }
+  .logo {
+    position: absolute;
+    left: 40px;
+    top: 20px;
+  }
+
+  .logo img {
+    width: 50px;
+    height: auto;
+    border-radius: 50%;
+    background: transparent;
+  }
+  .navlist li {
+    list-style: none;
+  }
+  .navlist li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1rem;
+    transition: 0.3s;
+    color: #fff;
+    position: relative;
+  }
+  .left-container,
+  .right-container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+  }
+  .left-container {
+    background-color: #262525;
+    width: 70%;
+    padding-left: 3rem;
+  }
+
+  .right-container {
+    background: linear-gradient(-45deg, #5db9ee, #262525 70%);
+    width: 30%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .icons .fa-brands {
+    color: #bbb;
+    font-size: 1.6rem;
+  }
+  .icons {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5rem;
+  }
+  .content {
+    margin-left: 2.2rem;
+  }
+  .content .intro {
+    font-size: 1.5rem;
+    color: #fff;
+  }
+  .content .intro span {
+    color: #5db9ee;
+  }
+  .content h1 {
+    font-size: 3rem;
+    color: #5db9ee;
+    margin-bottom: 0.5rem;
+  }
+  .content .detail {
+    font-size: 1rem;
+    color: #fff;
+    max-width: 430px;
+    margin: 0.5rem 0 1.5rem 0;
+    line-height: 1.8rem;
+  }
+  .btn-container button {
+    border: 0.1rem solid #5db9ee;
+    font-size: 1rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: 0.5s ease;
+  }
+  button:nth-child(1) {
+    background: #5db9ee;
+    color: #262525;
+  }
+  button:nth-child(2) {
+    background: transparent;
+    color: #5db9ee;
+    margin-left: 1rem;
+  }
+  button:nth-child(1):hover {
+    background: transparent;
+    color: #5db9ee;
+  }
+  button:nth-child(2):hover {
+    background: #5db9ee;
+    color: #262525;
+  }
+  .icons .fa-brands:hover {
+    cursor: pointer;
+    background: linear-gradient(#fff, red);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .circle:nth-child(1) {
+    width: 26rem;
+  }
+  .circle:nth-child(2) {
+    width: 20rem;
+    box-shadow: 0 0 25px #5db9ee;
+    animation: glow 3s infinite alternate;
+  }
+
+  .design .circle {
+    aspect-ratio: 1;
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+  }
+
+  .circle:nth-child(1) {
+    width: 26rem;
+    background: linear-gradient(90deg, transparent 50%, #262525 50%);
+  }
+  @keyframes glow {
+    from {
+      box-shadow: 0 0 10px #5db9ee;
+    }
+    to {
+      box-shadow:
+        0 0 30px #5db9ee,
+        0 0 60px #5db9ee;
+    }
+  }
+
+  .circle:nth-child(2) {
+    width: 20rem;
+    background: url("profile.jpeg") no-repeat center center/cover;
+    background-size: cover;
+    background-position: center;
+    border: 0.1rem solid white;
+   
+  }
+  .navlist li a::after {
+    content: "";
+    position: absolute;
+    background: #fff;
+    width: 100%;
+    height: 0.1rem;
+    left: 0;
+    bottom: -5px;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform 0.3s;
+  }
+  .navlist li a:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+  }
+  @keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+  /* ====================================================== */
+  .home-page {
+    min-height: 100vh;
+    width: 100%;
+    background: linear-gradient(135deg, #1f1f1f, #2f2f2f);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  /* Main Heading */
+  .home-page h1 {
+    font-size: 3.2rem;
+    color: #5db9ee;
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+  }
+
+  /* Sub Heading */
+  .home-page h2 {
+    font-size: 2rem;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+  }
+
+  /* Paragraph */
+  .home-page p {
+    color: #dcdcdc;
+    font-size: 1.1rem;
+    max-width: 700px;
+    line-height: 1.9rem;
+    margin-bottom: 2rem;
+  }
+
+  /* Button */
+  .home-page .btn {
+    padding: 12px 30px;
+    background: #5db9ee;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    border-radius: 30px;
+    transition: 0.3s ease;
+  }
+
+  /* Button Hover */
+  .home-page .btn:hover {
+    background: #3aa6e0;
+    transform: scale(1.05);
+  }
+
+  /* Animation */
+  .home-page h1,
+  .home-page h2,
+  .home-page p,
+  .home-page .btn {
+    animation: fadeInUp 1.2s ease;
+  }
+
+  /* ============================================
+    RESPONSIVE — LARGE TABLETS (max-width: 1024px)
+    ============================================ */
+  @media (max-width: 1024px) {
+    .logo {
+      left: 25px;
+      top: 15px;
+    }
+
+    .logo img {
+      width: 42px;
+    }
+    .left-container {
+      width: 65%;
+      padding-left: 2rem;
+    }
+
+    .right-container {
+      width: 35%;
+    }
+
+    .content h1 {
+      font-size: 2.5rem;
+    }
+
+    .content .intro {
+      font-size: 1.3rem;
+    }
+
+    .circle:nth-child(1) {
+      width: 22rem;
+    }
+
+    .circle:nth-child(2) {
+      width: 16rem;
+    }
+
+    .navlist {
+      gap: 2.5rem;
+    }
+  }
+
+  /* ============================================
+    RESPONSIVE — TABLETS (max-width: 768px)
+    ============================================ */
+  @media (max-width: 768px) {
+    .logo {
+      left: 15px;
+      top: 10px;
+    }
+
+    .logo img {
+      width: 38px;
+    }
+
+    /* Navbar */
+    .navlist {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      height: auto;
+      padding: 14px 20px 14px 60px; /* ← left mein 60px */
+      background: #262525;
+      justify-content: center;
+    }
+
+    /* Stack layout */
+    .portfolio-container {
+      flex-direction: column;
+    }
+
+    .left-container {
+      width: 100%;
+      height: auto;
+      min-height: 100vh;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 100px 2rem 3rem;
+    }
+
+    /* Icons row on tablet */
+    .icons {
+      flex-direction: row;
+      justify-content: center;
+      gap: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .content {
+      margin-left: 0;
+    }
+
+    .content h1 {
+      font-size: 2.2rem;
+    }
+
+    .content .intro {
+      font-size: 1.2rem;
+    }
+
+    .content .detail {
+      font-size: 0.95rem;
+      max-width: 100%;
+    }
+
+    .btn-container {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    button:nth-child(2) {
+      margin-left: 0;
+    }
+
+    /* Show right container below on tablet */
+    .right-container {
+      width: 100%;
+      height: 380px;
+      justify-content: center;
+    }
+
+    .design .circle {
+      left: 50%;
+    }
+
+    .circle:nth-child(1) {
+      width: 20rem;
+    }
+
+    .circle:nth-child(2) {
+      width: 15rem;
+    }
+
+    /* Home page */
+    .home-page h1 {
+      font-size: 2.4rem;
+    }
+
+    .home-page h2 {
+      font-size: 1.5rem;
+    }
+
+    .home-page p {
+      font-size: 1rem;
+    }
+  }
+
+  /* ============================================
+    RESPONSIVE — MOBILE (max-width: 480px)
+    ============================================ */
+  @media (max-width: 480px) {
+
+    .logo {
+      left: 12px;
+      top: 8px;
+    }
+
+    .logo img {
+      width: 34px;
+    }
+
+    .navlist {
+      flex-direction: column;
+      gap: 12px;
+      padding: 50px 0 15px; /* ← top mein 50px */
+      background: #262525;
+    }
+    .navlist li a {
+      font-size: 0.95rem;
+    }
+
+    /* Left section */
+    .left-container {
+      padding: 120px 1.2rem 2.5rem;
+    }
+
+    /* Icons */
+    .icons {
+      gap: 1.5rem;
+    }
+
+    /* Content */
+    .content .intro {
+      font-size: 1.1rem;
+    }
+
+    .content h1 {
+      font-size: 1.8rem;
+    }
+
+    .content .detail {
+      font-size: 0.9rem;
+      line-height: 1.6rem;
+      max-width: 100%;
+    }
+
+    /* Buttons */
+    .btn-container {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .btn-container button {
+      width: 100%;
+      max-width: 260px;
+    }
+
+    button:nth-child(2) {
+      margin-left: 0;
+    }
+
+    /* Right container photo */
+    .right-container {
+      width: 100%;
+      height: 300px;
+    }
+
+    .design .circle {
+      left: 50%;
+    }
+
+    .circle:nth-child(1) {
+      width: 16rem;
+    }
+
+    .circle:nth-child(2) {
+      width: 12rem;
+    }
+
+    /* Home page */
+    .home-page {
+      padding: 1.5rem;
+    }
+
+    .home-page h1 {
+      font-size: 2rem;
+    }
+
+    .home-page h2 {
+      font-size: 1.3rem;
+    }
+
+    .home-page p {
+      font-size: 0.95rem;
+      line-height: 1.7rem;
+    }
+
+    .home-page .btn {
+      padding: 10px 24px;
+      font-size: 0.95rem;
+    }
+  }
+
+  /* ============================================
+    RESPONSIVE — SMALL MOBILE (max-width: 360px)
+    ============================================ */
+  @media (max-width: 360px) {
+    .logo {
+      left: 10px;
+      top: 6px;
+    }
+
+    .logo img {
+      width: 28px;
+    }
+    .content h1 {
+      font-size: 1.5rem;
+    }
+
+    .content .intro {
+      font-size: 1rem;
+    }
+
+    .navlist li a {
+      font-size: 0.85rem;
+    }
+
+    .circle:nth-child(1) {
+      width: 13rem;
+    }
+
+    .circle:nth-child(2) {
+      width: 10rem;
+    }
+  }
